@@ -1,24 +1,71 @@
-*{
-    margin: 0;
-    box-sizing: border-box;
+body{/*los estilos se aplicarán a todo lo que está en body*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;/*cambia la tipografía*/
+    background-color: mediumvioletred;/*cambia el color del fondo del body*/
 }
-.caja1{
-    background-color: lightblue;
-    color: lightcoral;
-    height: 100px;
-    width: 200px;
-    text-align: center;
-    padding: 10px;
-    border: 5px solid steelblue;
-    margin: 20px;
+#contenedor{/* los estilos se aplicarán en todo lo que está en contenedor*/
+    border: 4px solid rgb(182, 93, 151);/*tamaño y color del borde*/
+    margin: 30px;/*se agrgo un margen de 30px*/
+    padding: 25px;/*espacio que hay entre el border y el contenido*/
+    background-color: rgb(255, 182, 221);/*cambia el color del fondo del contenedor*/
 }
-.caja2{
-    background-color: blueviolet;
-    color: antiquewhite;
-    height: 100px;
-    width: 200px;
-    text-align: center;
-    padding: 20px;
-    border: 5px dotted slategrey;
-    margin: 20px;
+header{/* los estilos se aplicarán en todo lo que está en header*/
+    border: 3px solid rgb(213, 131, 194);/*tamaño y color del borde*/
+    background-color: lightpink;/*cambia el color del fondo del header*/
+    padding: 20px;/*espacio que hay entre el border y el contenido*/
+    margin-bottom: 20px;/*se agregó un margen de 20px abajo*/
+    text-align: center;/*centra el texto*/
+}
+nav{/*los estilos se aplicarán en todo lo que está en nav*/
+    border: 3px solid cornsilk;/*tamaño y color del borde*/
+    background-color: cadetblue;/*cambia el color del fondo del nav*/
+    padding: 15px;/*espacio que hay entre el border y el contenido*/
+    margin-bottom: 20px;/*se agregó un margen de 20px abajo*/
+    display: flex;/*alinea el documento*/
+    justify-content: space-around;/*controla la alineación del documento*/
+}
+nav a{/*los estilos se aplicarán en todo lo que está en nav a*/
+    text-decoration: none;/*modifica la apariencia*/
+    color: deeppink;/*selecciona el color deseado*/
+    font-weight: bold;/*modfica apariencia de las letras*/
+}
+.tarjetas{/*los estilos se aplicarán en todo lo que está en tarjetas*/
+    border: 3px solid rgb(129, 3, 24);/*tamaño y color del borde*/
+    background-color: gainsboro;/*cambia el color del fondo del tarjetas*/
+    padding: 20px;/*espacio que hay entre el border y el contenido*/
+    margin-bottom: 20px;/*se agregó un margen de 20px abajo*/
+    display: flex;/*alinea el documento*/
+    justify-content: space-around;/*controla la alineación del documento*/
+}
+.card{/*los estilos se aplicarán en todo lo que está en card*/
+    border: 3px solid rgb(182, 93, 151);/*tamaño y color del borde*/
+    background-color: rgb(255, 182, 221);/*cambia el color del fondo del card*/
+    padding: 20px;/*espacio que hay entre el border y el contenido*/
+    margin: 10px;/*se agrgo un margen de 10px*/
+    border-radius: 10px;/*redondea las esquinas*/
+    width: 30%;/*grosor*/
+}
+.info{/*los estilos se aplicarán en todo lo que está en info*/
+    border: 3px solid rgb(213, 131, 194);/*tamaño y color del borde*/
+    background-color: lightpink;/*cambia el color del fondo del info*/
+    padding: 20px;/*espacio que hay entre el border y el contenido*/
+    margin-bottom: 20px;/*se agregó un margen de 20px abajo*/
+}
+footer{/*los estilos se aplicarán en todo lo que está en footer*/
+    border: 3px solid pink;/*tamaño y color del borde*/
+    background-color: gainsboro;/*cambia el color del fondo del footer*/
+    padding: 20px;/*espacio que hay entre el border y el contenido*/
+    text-align: center;/*centra el texto*/
+}
+@media(max-width:768px){/*los estilos se aplicarán en todo lo que está en @media*/
+    .tarjetas{
+        flex-direction: column;/*la dirección de los objetos de tarjetas*/
+        align-items: center;/*centra objetos*/
+    }
+    .card{
+        width: 90%; /*grosor*/
+    }
+    nav{
+        flex-direction: column;/*la dirección de los objetos de nav*/
+        align-items: center;/*centra objetos*/
+    }
 }
